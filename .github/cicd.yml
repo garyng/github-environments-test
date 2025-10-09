@@ -1,0 +1,32 @@
+name: test
+
+on:
+  push:
+
+jobs:
+  run-on-no-env:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test
+        run: echo "hi"
+
+  run-on-env1:
+    runs-on: ubuntu-latest
+    environment: env1
+    steps:
+      - name: Test
+        run: echo "hi"
+
+  run-on-env2:
+    runs-on: ubuntu-latest
+    environment: env2
+    steps:
+      - name: Test
+        run: echo "hi"
+
+  run-on-env1-2:
+    runs-on: ubuntu-latest
+    environment: env1
+    steps:
+      - name: Test
+        run: echo "hi"
